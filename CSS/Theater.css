@@ -1,0 +1,88 @@
+.navbar{
+    background-image: linear-gradient(to right,rgb(102, 64, 240),black) ;
+   }
+
+   .logo{
+    width: 60px;
+    height: 7vh;
+    transform: translateY(-2px);
+   }
+
+   body{
+    background-color: black;
+   }
+
+
+   h1{
+    color: rgb(181, 37, 243);
+    text-align: center;
+   }
+
+
+   h3{
+    color: rgb(238, 13, 81);
+    text-align: center;
+    justify-content: center;
+    background-color: chartreuse;
+   }
+
+   .Theater{
+    
+    border: 3px solid rgb(237, 218, 255);
+    width: 1000px;
+    height: 500px;
+    margin: auto;
+    border-radius: 3px;
+    background-color: beige;
+   }
+
+   .Theater2{
+    
+    border: 3px solid rgb(237, 218, 255);
+    width: 1000px;
+    height: 1000px;
+    margin: auto;
+    border-radius: 3px;
+    background-color: aquamarine;
+   }
+
+   .Theater3{
+    
+    border: 3px solid rgb(237, 218, 255);
+    width: 1000px;
+    height: 500px;
+    margin: auto;
+    border-radius: 3px;
+    background-color: rgb(224, 162, 253);
+   }
+   .img-fluid1{
+    width: 990px;
+    height: 400px;
+   }
+
+   .t1{
+    width: 990px;
+    height: 400px;
+   }
+
+
+   .t2{
+    width: 990px;
+    height: 400px;
+   }
+   
+   p{
+    
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 20px;
+    font-style:normal;
+    font-weight: bold;
+    text-align: justify;
+    text-indent: 100px;
+    letter-spacing: 2px;
+    word-spacing: 5px;
+    line-height: 20px;
+    color: rgb(8, 21, 216);
+   }
+
+   

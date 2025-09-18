@@ -1,0 +1,201 @@
+body{
+    background-color: black;
+}
+
+.Image1{
+    
+    border: 3px solid rgb(214, 12, 12);
+    outline: red;
+    
+    width: 360px;
+    height: 100px;
+    margin: auto;
+    background-color: aquamarine;
+    border-radius: 3px;
+    
+    
+
+    
+}
+
+.navbar{
+    background-image: linear-gradient(to right,rgb(102, 64, 240),black) ;
+   }
+
+   .logo{
+    width: 60px;
+    height: 7vh;
+    transform: translateY(-2px);
+   }
+
+   .Image2{
+    
+    border: 3px solid rgb(214, 12, 12);
+    outline: red;
+    
+    width: 360px;
+    height: 100px;
+    margin: auto;
+    background-color: aquamarine;
+    border-radius: 3px;
+    
+
+    
+}
+
+.Image3{
+    border: 3px solid rgb(214, 12, 12);
+    outline: red;
+    
+    width: 360px;
+    height: 100px;
+    margin: auto;
+    background-color: aquamarine;
+    border-radius: 3px;
+   
+}
+
+.Image4{
+    border: 3px solid rgb(214, 12, 12);
+    outline: red;
+    
+    width: 360px;
+    height: 100px;
+    margin: auto;
+    background-color: aquamarine;
+    border-radius: 3px;
+   
+}
+
+.Image5{
+    border: 3px solid rgb(214, 12, 12);
+    outline: red;
+    
+    width: 360px;
+    height: 100px;
+    margin: auto;
+    background-color: aquamarine;
+    border-radius: 3px;
+   
+}
+
+.Image6{
+    border: 3px solid rgb(214, 12, 12);
+    outline: red;
+    
+    width: 360px;
+    height: 100px;
+    margin: auto;
+    background-color: aquamarine;
+    border-radius: 3px;
+   
+}
+
+.New{
+    background-color: aliceblue;
+}
+
+.Image7{
+    border: 3px solid rgb(214, 12, 12);
+    outline: red;
+    
+    width: 360px;
+    height: 100px;
+    margin: auto;
+    background-color: rgb(78, 7, 241);
+    border-radius: 3px;
+   
+}
+
+.Image8{
+    border: 3px solid rgb(214, 12, 12);
+    outline: red;
+    
+    width: 360px;
+    height: 100px;
+    margin: auto;
+    background-color: rgb(78, 7, 241);
+    border-radius: 3px;
+   
+}
+
+.Image9{
+    border: 3px solid rgb(214, 12, 12);
+    outline: red;
+    
+    width: 360px;
+    height: 100px;
+    margin: auto;
+    background-color: rgb(78, 7, 241);
+    border-radius: 3px;
+    
+   
+}
+
+.img-fluid2{
+    width: 360px;
+    height: 400px;
+}
+
+.Image10{
+    border: 3px solid rgb(214, 12, 12);
+    outline: red;
+    
+    width: 360px;
+    height: 100px;
+    margin: auto;
+    background-color: rgb(78, 7, 241);
+    border-radius: 3px;
+    
+   
+}
+
+.Image11{
+    border: 3px solid rgb(214, 12, 12);
+    outline: red;
+    
+    width: 360px;
+    height: 100px;
+    margin: auto;
+    background-color: rgb(78, 7, 241);
+    border-radius: 3px;
+    
+   
+}
+
+.Image12{
+    border: 3px solid rgb(214, 12, 12);
+    outline: red;
+    
+    width: 360px;
+    height: 100px;
+    margin: auto;
+    background-color: rgb(78, 7, 241);
+    border-radius: 3px;
+    
+   
+}
+
+
+.Image13{
+    
+    width: 1500px;
+    height: 800px;
+    margin: auto;
+    border-radius: 3px;
+    padding-right: 3px;
+    
+
+  }
+
+.img-fluid:hover{
+    filter: grayscale(0);
+    cursor: pointer;
+    transform: scale(1.1);
+   }
+
+   .td_img-fluid:hover{
+    filter: grayscale(0);
+    cursor: pointer;
+    transform: scale(1.1);
+   }

@@ -1,0 +1,22 @@
+.logo{
+    width: 60px;
+    height: 7vh;
+    transform: translateY(-2px);
+  
+  
+   }
+   .navbar{
+    background-image: linear-gradient(to right,rgb(102, 64, 240),black) ;
+   }
+
+   body{
+    background-color: black;
+   }
+
+   h1{
+    color: aliceblue;
+   }
+
+   label{
+    color: white;
+   }

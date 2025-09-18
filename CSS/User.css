@@ -1,0 +1,86 @@
+
+.form-group{
+    margin-bottom: 30px;
+    text-align: center;
+    justify-content: center;
+   }
+
+.lable{
+    text-align: center;
+}
+
+.user-box{
+    width: 800px;
+    height: 1000px;
+    margin: auto;
+    background-color: rgb(187, 83, 235);
+    border-radius: 3px;
+}
+
+.table{
+    text-align: center;
+    padding: 30px;
+    justify-content: center;
+    padding-top: 3px;
+    margin-right: 3px;
+}
+
+td{
+    text-align: center;
+}
+
+
+form{
+    width: 300px;
+    margin-left: 20px;
+   
+}
+
+form label{
+    display: flex;
+    margin-top: 20px;
+    font-size: 18px;
+    justify-content: center;
+    text-align: center;
+
+}
+
+form input{
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border: 1px solid rgb(61, 61, 236);
+    border-radius: 6px;
+    outline: none;
+    align-items: center;
+    
+
+}
+
+input[type="submit"]{
+    width:350px;
+    height:40px;
+    margin-top: 20px;
+    border: none;
+    background-color: #cf170a;
+    color: rgb(5, 25, 43);
+    font-size: 20px;
+    text-align: center;
+    padding-right: 30px;
+ 
+   
+}
+
+body{
+    background-color: #0b1b38;
+}
+
+.lable{
+    text-align: center;
+}
+
+h1{
+    text-align: center;
+    padding-top: 15px;
+    justify-content: center;
+}

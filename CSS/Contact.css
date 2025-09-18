@@ -1,0 +1,92 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: #1b1b1b;
+    text-align: center;
+
+}
+
+h1{
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 50px;
+    color: white;
+    font-weight: 600;
+    padding-bottom: 20px;
+}
+p{
+    color: #d2d2d2;
+
+}
+
+p.input.textarea.lable{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.container{
+    max-width: 1320px;
+    margin: 0 auto;
+    padding: 5%;
+}
+
+form{
+    max-width: 500px;
+    margin: 0 auto;
+    text-align: left;
+    padding: 20px 0;
+
+}
+
+input,textarea,lable{
+    display: block;
+    margin: 0 auto; 
+    width: 100%; 
+    color: #aca3a3; 
+}
+
+input,textarea{
+    background-color: transparent;
+    border: 0;
+    border-bottom: 2px solid #a39c9c;
+}
+
+input[type="submit"]{
+    background-color: #947999;
+    padding: 15px 0;
+    color: white;
+    font-size: 18px;
+    border-bottom: none;
+    margin-top: 30px;
+    cursor: pointer;
+    transition: all .3s ease;
+
+}
+input[type="submit"]:hover{
+    background: #fff;
+    color: #1b1c1e;
+}
+
+input,textarea{
+    color: white;
+    font-size: 18px;
+    padding: 10px;
+}
+
+input:focus,textarea:focus{
+    outline: 1px solid #828282;
+}
+
+.navbar{
+    background-image: linear-gradient(to right,rgb(102, 64, 240),black) ;
+   }
+  
+.logo{
+    width: 60px;
+    height: 7vh;
+    transform: translateY(-2px);
+  
+  
+   }
